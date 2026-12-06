@@ -62,7 +62,7 @@ The receiver will listen for incoming UDP packets on port 5000
 2.) Start the sender
 On the sending computer, run:
 _python sender.py receiverIP fileToSend_
-Replace the IP address with the receiver's actual IPv4 address and specify the file to transfer
+Replace the IP address with the receiver's actual IPv4 address and specify the file to transfer (FILE MUST BE IN SAME DIRECTORY AS PYTHON FILES, OTHERWISE SPECIFY LOCATION)
 
 3.) To introduce a 20% probability of packet loss, start the receiver using:
 _python receiver.py 0.2_
